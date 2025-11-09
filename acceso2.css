@@ -1,0 +1,144 @@
+body {
+  font-family: Arial, sans-serif;
+  /*background-color: #eaffe3;  fondo clarito */
+  
+   background: url("imagenes/acceso2.jpg") no-repeat center center fixed;
+  background-size: cover;  /* Hace que la imagen se ajuste a toda la pantalla */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  width: 350px;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #004d99; /* azul de la plataforma */
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+  text-align: left;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: #004d99;
+  box-shadow: 0 0 5px rgba(0,77,153,0.5);
+}
+
+button {
+  background: #004d99;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+  width: 100%;
+}
+
+button:hover {
+  background: #0066cc;
+}
+/* === BARRA DE MENÚ SUPERIOR (IGUAL A ACCESO.CSS) === */
+.navbar {
+  width: 100%;
+  font-family: "Poppins", "Comic Sans MS", sans-serif;
+  box-sizing: border-box;
+  background: linear-gradient(90deg, #fff8e1, #fffde7);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 25px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+/* === LOGO Y NOMBRE === */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.logo:hover .logo-img {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 22px;
+  color: #ff9800;
+  transition: color 0.3s;
+}
+
+.logo:hover .brand {
+  color: #ffa726;
+}
+
+/* === MENÚ DE NAVEGACIÓN === */
+.menu {
+  display: flex;
+  gap: 20px;
+  flex-wrap: nowrap;
+}
+
+.menu a {
+  text-decoration: none;
+  margin-left: 10px;
+  font-weight: 600;
+  color: #4caf50;
+  transition: color 0.3s, transform 0.2s;
+  font-size: 18px;
+}
+
+.menu a:hover {
+  color: #388e3c;
+  transform: scale(1.05);
+}
+
+/* === ESPACIADO DEL CONTENIDO BAJO LA BARRA === */
+body {
+  padding-top: 80px; /* evita que el contenido se oculte detrás de la barra */
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden; /* ✅ Evita que aparezca scroll */
+  margin: 0;
+  padding: 0;
+}

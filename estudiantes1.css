@@ -1,0 +1,68 @@
+/* Fondo general */
+body {
+  background: linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.6)),
+              url('imagenes/fondo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Pacifico', cursive;
+}
+
+/* Barra superior */
+.navbar-brand {
+  font-size: 1.5rem;
+  font-family: 'Pacifico', cursive;
+  color: #ff9800 !important;
+  letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+  color: #e65100 !important;
+}
+
+.nav-link {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #4caf50 !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #1b5e20 !important;
+}
+
+/* Títulos */
+h1 {
+  font-size: 3.5rem;
+  color: #ff9800;
+  margin-bottom: 90px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #4caf50;
+  margin-top: 80px;
+}
+
+/* Botones */
+button {
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  padding: 40px 80px;
+  margin: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 1.8rem; /*tamano de la letra*/
+}
+
+button:hover {
+  background-color: #e65100;
+}
+p{
+  font-size: 1.8rem;
+  color: black;
+  margin-top: 80px;
+}

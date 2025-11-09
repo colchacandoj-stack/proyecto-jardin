@@ -1,0 +1,172 @@
+/* === ESTILO GENERAL === */
+body {
+  margin: 0;
+  font-family: "Poppins", "Comic Sans MS", sans-serif;
+  background: url("imagenes/fondo.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* === BARRA DE MENÚ SUPERIOR === */
+.navbar {
+  width: 100%;
+  box-sizing: border-box; /* ✅ asegura que el padding no sume ancho extra */
+  background: linear-gradient(90deg, #fff8e1, #fffde7);
+  display: flex;
+  justify-content: space-between; /* ✅ logo izq, menú der */
+  align-items: center;
+  padding: 10px 25px; /* 🔧 menos margen lateral */
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 40;
+}
+
+
+.menu {
+  display: flex;
+  gap: 20px;
+  flex-wrap: nowrap; /* ✅ evita salto de línea */
+}
+
+/* === LOGO Y NOMBRE === */
+/* ✅ Logo completo clicable */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.logo:hover .logo-img {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 22px;
+  color: #ff9800;
+  transition: color 0.3s;
+}
+
+.logo:hover .brand {
+  color: #ffa726;
+}
+
+
+.brand:hover {
+  color: #ffa726;
+}
+
+/* === MENÚ DE NAVEGACIÓN === */
+.menu a {
+  text-decoration: none;
+  margin-left: 10px; /* 🔽 más compacto */
+  font-weight: 600;
+  color: #4caf50;
+  transition: color 0.3s, transform 0.2s;
+  font-size: 18px; /* 🔽 reduce un poco el tamaño para evitar desborde */
+  
+}
+
+
+.menu a:hover {
+  color: #388e3c;
+  transform: scale(1.05);
+}
+
+/* === TÍTULO PRINCIPAL === */
+.titulo-bienvenida {
+  margin-top: 100px; /* ajustado por barra más baja */
+  text-align: center;
+  font-size: 36px;
+  color: #ff9800;
+  letter-spacing: 1px;
+}
+
+/* === CUADRO DE LOGIN === */
+.login-container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+  margin-top: 25px;
+  border: 2px solid #ffd180;
+}
+
+.login-container h2 {
+  margin-bottom: 5px;
+  color: #ff9800;
+  font-size: 20px;
+}
+
+/* 🌟 Mejora visual de la frase */
+.login-container h3 {
+  color: #6a1b9a; /* tono violeta cálido visible */
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* === ETIQUETAS Y CAMPOS === */
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+  text-align: left;
+  font-size: 14px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 2px solid #ffd180;
+  border-radius: 8px;
+  background-color: #fffaf2;
+  transition: all 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #ffb74d;
+  box-shadow: 0 0 6px rgba(255, 183, 77, 0.5);
+}
+
+/* === BOTÓN DE INGRESO === */
+button {
+  background: linear-gradient(to right, #ff9800, #ffa726);
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  width: 100%;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(to right, #ffa726, #ffb74d);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255, 183, 77, 0.5);
+}
+
+/* === EFECTO HOVER EN LOGIN === */
+.login-container:hover {
+  box-shadow: 0 6px 16px rgba(255, 204, 92, 0.3);
+}

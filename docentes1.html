@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo Docente - Sunshine Academy</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- CSS propio -->
+  <link rel="stylesheet" href="docentes1.css">
+</head>
+<body>
+  <!-- BARRA DE MENÚ -->
+  <header class="navbar">
+    <a href="index1.html" class="logo">
+      <img src="imagenes/logo1.jpg" alt="Logo Happy Growing" class="logo-img">
+      <span class="brand">HAPPY GROWING</span>
+    </a>
+
+    <nav class="menu">
+      <a href="index1.html" rel="noopener noreferrer">
+        <img src="imagenes/acceso.png" alt="INICIO" width="30" height="24" class="d-inline-block align-text-top">
+        CERRAR SESIÓN
+      </a>
+    </nav>
+  </header>
+
+  <!--Contenido principal -->
+  <div class="container text-center mt-5">
+    <h1>Módulo Docente</h1>
+
+    <!-- Generación de reportes -->
+    <section class="mt-4">
+      <h2>Generación de reportes</h2>
+      <p>Descarga y visualiza los reportes de tus estudiantes.</p>
+      <button class="btn btn-warning btn-lg mt-3" onclick="window.location.href='reporte-docentes.php'">
+        📊 Generar Reportes
+      </button>
+    </section>
+
+    <!-- Descargar rúbrica de evaluación -->
+    <section class="mt-5">
+      <h2>Rúbrica de Evaluación</h2>
+      <p>Puedes descargar la rúbrica de evaluación para tus clases.</p>
+      <a href="documentos/rubrica.docx" download class="btn btn-success btn-lg mt-3">
+        📥 Descargar Rúbrica
+      </a>
+    </section>
+
+    <!-- Ir a actividades grupales -->
+    <section class="mt-6">
+      <h2>Actividades Grupales</h2>
+      <p>Accede al módulo de actividades grupales para tus estudiantes.</p>
+      <button class="btn btn-primary btn-lg mt-2" onclick="cerrarSesion()">
+        🎮 Ir a Actividades Grupales
+      </button>
+    </section>
+
+    <!-- Observaciones Personalizadas -->
+    <section class="mt-7">
+      <h2>Observaciones Personalizadas</h2>
+      <p>En esta sección podrás registrar observaciones individuales de tus estudiantes.</p>
+      <button class="btn btn-info btn-lg mt-2" onclick="window.location.href='observaciones.php'">
+        ✏️ Ver Ejemplo de Observaciones
+      </button>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center mt-5 mb-3 text-muted">
+    © Sunshine Academy - Plataforma Docente
+  </footer>
+
+  <script>
+    //Cerrar sesión y redirigir a actividades grupales
+    function cerrarSesion() {
+      alert("Sesión cerrada. Redirigiendo a Actividades Grupales...");
+      window.location.href = "canciones_rimas.php";
+    }
+  </script>
+</body>
+</html>

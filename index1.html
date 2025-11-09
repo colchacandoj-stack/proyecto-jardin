@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HappyGrowing</title>
+    <link rel="stylesheet" href="style1.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    
+    <!--BARRA DE MENU DE LA PAGINA -->
+    <nav class="navbar navbar-expand-md bg-body-tertiary">
+        <div class="container-fluid">
+            <!--LOGO + NOMBRE -->
+            <a class="navbar-brand" href="index1.html">
+                <img src="imagenes/logo.jpg" alt="Bootstrap" width="30" height="24" class="d-inline-block align-text-top">
+                HAPPY GROWING
+            </a>
+
+            <!--CONTENIDO DEL MENU HACIA LA DERECHA-->
+            <ul class="nav justify-content-end">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" 
+                       href="https://www.instagram.com/happygrowing.ec/" 
+                       target="_blank" rel="noopener noreferrer">
+                        <img src="imagenes/instagram.png" alt="Instagram" width="30" height="24" class="d-inline-block align-text-top">
+                        INSTAGRAM
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" 
+                       href="https://www.facebook.com/p/Happy-Growing-100063652538106/" 
+                       target="_blank" rel="noopener noreferrer">
+                        <img src="imagenes/ah.png" alt="Facebook" width="30" height="24" class="d-inline-block align-text-top">
+                        FACEBOOK
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" 
+                       href="contacto.php" 
+                        rel="noopener noreferrer">
+                       <img src="imagenes/datos-de-contacto.png" alt="CONTACTO" width="30" height="24" class="d-inline-block align-text-top">
+                        CONTACTO
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="container text-center d-flex flex-column justify-content-center align-items-center vh-100">
+        <!-- Título -->
+        <h1 class="titulo-principal mb-5">SUNSHINE ACADEMY</h1>
+
+        <!-- Tarjetas de opciones -->
+        <div class="row">
+            <!-- Estudiante -->
+            <div class="col-md-4">
+                <a href="acceso.php" class="card-link">
+                    <div class="card-opcion">
+                        <img src="imagenes/estudiante.jpg" alt="Estudiante" class="icono-opcion">
+                        <h3>Ingresar como Estudiante</h3>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Docente -->
+            <div class="col-md-4">
+                <a href="acceso2.php" class="card-link">
+                    <div class="card-opcion">
+                        <img src="imagenes/profe.png" alt="Docente" class="icono-opcion">
+                        <h3>Ingresar como Docente</h3>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Actividades grupales -->
+            <div class="col-md-4">
+                <a href="canciones_rimas.php" class="card-link">
+                    <div class="card-opcion">
+                        <img src="imagenes/grupales.jpg" alt="Actividades" class="icono-opcion">
+                        <h3>Actividades 
+                            Grupales</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
